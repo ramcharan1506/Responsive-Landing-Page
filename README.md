@@ -17,4 +17,4 @@ This project is a responsive landing page created using HTML, CSS, and JavaScrip
 
 ## Author
 
-Haritha Kari
+Sri Ram Charan Pemma
